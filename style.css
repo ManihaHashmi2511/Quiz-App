@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Georgia, 'Times New Roman', Times, serif; */
+    font-family: "sail";
+}
+body{
+    background: url(purple\ bg.jpg) no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+.app{
+    width: 90%;
+    /* background: linear-gradient(90deg, #030637, #3C0753,  #720455, #910A67); */
+    background: linear-gradient(#ecadb1, #d6cbd3,  #bdcebe, #ada397, #ecadb1);
+    max-width: 600px;
+    margin: 100px auto 0;
+    padding: 30px 30px 50px;
+    color: #000;
+    border-radius: 10px;
+}
+h1{
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    padding-bottom: 30px;
+    font-family: "Sail", sans-serif;
+    font-size: 37px;
+    color: navy;
+    border-bottom: 1px solid #333;
+}
+.quiz{
+    padding: 20px 0;
+}
+h2{
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: 600;
+    color: navy;
+}
+.btn{
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    color: navy;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    text-align: left;
+    transition: all .2s ;
+}
+.btn:hover:not([disabled]){
+    background-color: #faebd7;
+}
+.btn:disabled{
+    cursor: no-drop;
+}
+#nxt-btn{
+    background-color: navy ;
+    font-weight: 600;
+    height: 45px;
+    width: 150px;
+    color: #ecadb1;
+    float: right;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 22px;
+}
+#nxt-btn:hover{
+    background-color: #d6cbd3;
+    border: 1px solid navy;
+    color: navy;
+}
+.correct{
+    background-color: #9aeabc;
+}
+.incorrect{
+    background-color: #fc8080;
+}
